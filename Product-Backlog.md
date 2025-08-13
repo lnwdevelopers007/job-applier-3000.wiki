@@ -20,3 +20,7 @@
 * Accept or reject candidate
 * Manage their profile
 * Receive email notification
+
+## All users
+* Log in and log out
+* Landing page
