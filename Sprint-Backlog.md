@@ -8,7 +8,7 @@
 - SRS document (Small 3 hrs)
 - Proposal (Small 2 hrs)
   - Assumption and risk detail (Small 2hrs)
-- Boilerplate()
+- Boilerplate
   - Deciding Go test (Small 3hrs)
   - Installation guide (Small 1 hr)
   - Coding guideline (Small 2 hrs)
