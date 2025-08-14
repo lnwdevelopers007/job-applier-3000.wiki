@@ -1,3 +1,12 @@
+## Elaboration Sprint
+- Mock up UI
+- Study Go
+- Study Svelte
+- SRS document
+- Proposal
+- Boilerplate
+- Assumption and risk detail
+
 ## Core Sprint (Job dashboard)
 - Connect to MongoDB
 - Filter by date range backend
