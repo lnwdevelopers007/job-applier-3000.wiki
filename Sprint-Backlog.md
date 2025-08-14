@@ -1,19 +1,23 @@
 ## Elaboration Sprint
-- Mock up UI (Medium 4hrs)
-  - Landing page fully (
-  - Job listing page (
-  - Company dashboard (
+- Mock up UI Wireframes(Medium 4hrs)
+- Landing page fully (Small 3 hrs)
+- Job listing page fully (Small 2 hrs)
+- Company dashboard fully (Small 3 hrs)
 - Study Go (Medium 4hrs)
 - Study Svelte (Large 6hrs)
 - SRS document (Small 3 hrs)
 - Proposal (Small 2 hrs)
-- Boilerplate(Medium 5 hrs)
-- Assumption and risk detail (Small 2hrs)
-- Deciding Go test (Small 3hrs)
+  - Assumption and risk detail (Small 2hrs)
+- Boilerplate()
+  - Deciding Go test (Small 3hrs)
+  - Installation guide (Small 1 hr)
+  - Coding guideline (Small 2 hrs)
+  - Github CI (Small 2 hrs)
+  - Connect to MongoDB (Small 2 hrs)
+- Data field researching (Small 3 hrs)
 - Presentation slide for next week (Small 3hrs)
 
 ## Core Sprint (Job dashboard) later on
-- Connect to MongoDB
 - Filter by date range backend
 - Filter by other options backend
 - Filter by date range frontend
