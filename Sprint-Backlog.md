@@ -1,11 +1,11 @@
 ## Elaboration Sprint
-- Mock up UI
-- Study Go
-- Study Svelte
-- SRS document
-- Proposal
-- Boilerplate
-- Assumption and risk detail
+- Mock up UI (Medium 4hrs)
+- Study Go (Medium 4hrs)
+- Study Svelte (Large 6hrs)
+- SRS document (Small 3 hrs)
+- Proposal (Small 2 hrs)
+- Boilerplate(Medium 5 hrs)
+- Assumption and risk detail (Small 2hrs)
 
 ## Core Sprint (Job dashboard)
 - Connect to MongoDB
