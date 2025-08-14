@@ -4,3 +4,7 @@
 - Filter by other options backend
 - Filter by date range frontend
 - Filter frontend
+- Search backend
+- Search bar frontend
+- Create job posting
+- Display job posting
