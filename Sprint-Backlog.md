@@ -8,7 +8,7 @@
 - Assumption and risk detail (Small 2hrs)
 - Deciding Go test (Small 3hrs)
 
-## Core Sprint (Job dashboard)
+## Core Sprint (Job dashboard) later on
 - Connect to MongoDB
 - Filter by date range backend
 - Filter by other options backend
