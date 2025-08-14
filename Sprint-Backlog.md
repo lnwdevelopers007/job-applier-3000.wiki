@@ -1,5 +1,8 @@
 ## Elaboration Sprint
 - Mock up UI (Medium 4hrs)
+  - Landing page fully (
+  - Job listing page (
+  - Company dashboard (
 - Study Go (Medium 4hrs)
 - Study Svelte (Large 6hrs)
 - SRS document (Small 3 hrs)
