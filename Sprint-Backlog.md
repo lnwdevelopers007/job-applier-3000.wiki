@@ -7,6 +7,7 @@
 - Boilerplate(Medium 5 hrs)
 - Assumption and risk detail (Small 2hrs)
 - Deciding Go test (Small 3hrs)
+- Presentation slide for next week (Small 3hrs)
 
 ## Core Sprint (Job dashboard) later on
 - Connect to MongoDB
