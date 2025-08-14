@@ -6,6 +6,7 @@
 - Proposal (Small 2 hrs)
 - Boilerplate(Medium 5 hrs)
 - Assumption and risk detail (Small 2hrs)
+- Deciding Go test (Small 3hrs)
 
 ## Core Sprint (Job dashboard)
 - Connect to MongoDB
