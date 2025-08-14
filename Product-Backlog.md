@@ -16,6 +16,8 @@
 ## Company
 * Date time interval for job post
 * Edit job post
+* Create job post
+* Close job post
 * View candidate detail
 * Accept or reject candidate
 * Manage their profile
