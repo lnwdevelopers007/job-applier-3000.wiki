@@ -4,6 +4,8 @@
 - Location
 - Type of work (Full time or part time)
 - Salary
+- Available period (Start date and end date)
+- Available positions
 
 - Privacy policy
 
