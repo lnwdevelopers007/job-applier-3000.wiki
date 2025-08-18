@@ -2,7 +2,7 @@
 
 - Position that is needed
 - Location
-- Type of work (Full time or part time)
+- Type of work (Full time or part time or internship)
 - Salary
 - Available period (Start date and end date)
 - Available positions
