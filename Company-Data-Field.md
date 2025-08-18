@@ -7,7 +7,7 @@
 
 - Privacy policy
 
-### Key Responsibilities (Optional)
+### Key Responsibilities (Optional) [What does this job do?]
 
 - Duty 1
 - Duty 2
@@ -22,7 +22,8 @@
 
 ### Working Location (Optional)
 
-- Location
+- Location link
+- Picture of workspaces
 
 ### Common question from entrepreneur
 
