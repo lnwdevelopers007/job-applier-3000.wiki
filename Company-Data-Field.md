@@ -25,7 +25,7 @@
 - Location link
 - Picture of workspaces
 
-### Common question from entrepreneur
+### Common question from entrepreneur during interview
 
 - Question 1
 
