@@ -21,3 +21,6 @@
   - feat: new feature or major changes
 
 Example commit message: test: Add filter query test for job posting.
+
+## Github actions
+- Add badges for Github CI in README.md for everyone.
