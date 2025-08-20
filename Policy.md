@@ -5,6 +5,7 @@
 ## Work policies
 - Follow pull request coding guidelines [[Coding Guideline]].
 - The work must pass the revision before considering as done.
+- Providing reasons for denying pull requests and exact expected criteria.
 
 ## Github branch policies
 - Naming by features for example backend-filter-by-date.
