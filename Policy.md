@@ -29,3 +29,6 @@ Example commit message: test: Add filter query test for job posting.
 ## Github issues and Github project
 - Issues must be labeled into type of work
 - Time of work for each issue must be estimated during sprint planning.
+
+## Bugs
+- Bug issues must follow the bug issue template.
