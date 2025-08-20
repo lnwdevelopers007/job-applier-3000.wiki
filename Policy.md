@@ -32,3 +32,6 @@ Example commit message: test: Add filter query test for job posting.
 
 ## Bugs
 - Bug issues must follow the bug issue template.
+
+## Communication
+- Use discord server to communicate with team members
