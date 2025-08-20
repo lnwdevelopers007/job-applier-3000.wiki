@@ -26,6 +26,7 @@
 - Back
   - Database schema design
   - Simple job posting API query from the database
+  - Advanced job posting API with filter options
 - Github action for checking code formats
 
 ## Core Sprint (Job dashboard) later on
