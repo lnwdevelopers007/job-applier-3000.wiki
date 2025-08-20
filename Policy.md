@@ -24,3 +24,7 @@ Example commit message: test: Add filter query test for job posting.
 
 ## Github actions
 - Add badges for Github CI in README.md for everyone.
+
+## Github issues and Github project
+- Issues must be labeled into type of work
+- Time of work for each issue must be estimated during sprint planning.
