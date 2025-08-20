@@ -19,3 +19,4 @@
   - fix: bug fix
   - refactor: refactor existing code
   - feat: new feature or major changes
+Example commit message: test: Add filter query test for job posting.
