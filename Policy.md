@@ -12,3 +12,10 @@
 
 ## Github commits
 - Using informative description to describe what have you done.
+- prefix commits
+  - test: add test files
+  - minor: small changes
+  - doc: update documentation
+  - fix: bug fix
+  - refactor: refactor existing code
+  - feat: new feature or major changes
