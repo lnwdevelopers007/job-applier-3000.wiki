@@ -1,4 +1,4 @@
 |Type|Endpoint|Description|
 |-|-|-|
 |GET|/jobs|Retrieve all jobs|
-|POST|/jobs|Create Job Postings|
+|POST|/jobs|Create a Job Posting|
