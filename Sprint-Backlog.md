@@ -21,6 +21,7 @@
 - Cross origin API call Go-Svelte
 - Simple page in Svelte side for job posting dashboard
 - Simple job posting API query from the database
+- Github action for checking code formats
 - Design
   - Mock up UI Wireframes (Medium 4hrs)
   - Job detail page fully
