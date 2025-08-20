@@ -1,6 +1,12 @@
 Subject to changes.
-# Golang (server)
+
+## Golang (server)
 - Use `gofmt` to format
 - More info [here](https://google.github.io/styleguide/go/)
-# Svelte (client)
+
+## Svelte (client)
 - Use `prettier` to format.
+
+## Pull requests
+- Your pull requests must follow our template.
+- Your pull requests must pass github actions
