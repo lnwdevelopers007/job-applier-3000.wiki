@@ -20,8 +20,12 @@
 
 ## Second Elaboration Sprint
 - Cross origin API call Go-Svelte
-- Simple page in Svelte side for job posting dashboard
-- Simple job posting API query from the database
+- Front
+  - Simple page in Svelte side for job posting dashboard
+  - Navigation bar in Svelte
+- Back
+  - Database schema design
+  - Simple job posting API query from the database
 - Github action for checking code formats
 
 ## Core Sprint (Job dashboard) later on
