@@ -1,5 +1,6 @@
 ## First Elaboration Sprint
 - Design
+  - Mock up UI Wireframes (Medium 4hrs)
   - Landing page fully (Small 3 hrs)
   - Job listing page fully (Small 2 hrs)
   - Company dashboard fully (Small 3 hrs)
@@ -22,11 +23,6 @@
 - Simple page in Svelte side for job posting dashboard
 - Simple job posting API query from the database
 - Github action for checking code formats
-- Design
-  - Mock up UI Wireframes (Medium 4hrs)
-  - Job detail page fully
-  - Candidate page fully
-
 
 ## Core Sprint (Job dashboard) later on
 - Filter by date range backend
