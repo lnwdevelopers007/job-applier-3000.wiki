@@ -1,8 +1,8 @@
-## Elaboration Sprint
-- Mock up UI Wireframes(Medium 4hrs)
-- Landing page fully (Small 3 hrs)
-- Job listing page fully (Small 2 hrs)
-- Company dashboard fully (Small 3 hrs)
+## First Elaboration Sprint
+- Design
+  - Landing page fully (Small 3 hrs)
+  - Job listing page fully (Small 2 hrs)
+  - Company dashboard fully (Small 3 hrs)
 - Study Go (Medium 4hrs)
 - Study Svelte (Large 6hrs)
 - SRS document (Small 3 hrs)
@@ -17,9 +17,13 @@
 - Data field researching (Small 3 hrs)
 - Presentation slide for next week (Small 3hrs)
 
-## Second Sprint
+## Second Elaboration Sprint
 - Cross origin API call Go-Svelte
 - Simple page in Svelte side for job posting dashboard
+- Design
+  - Mock up UI Wireframes (Medium 4hrs)
+  - Job detail page fully
+  - Candidate page fully
 
 
 ## Core Sprint (Job dashboard) later on
