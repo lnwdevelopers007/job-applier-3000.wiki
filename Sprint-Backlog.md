@@ -17,6 +17,11 @@
 - Data field researching (Small 3 hrs)
 - Presentation slide for next week (Small 3hrs)
 
+## Second Sprint
+- Cross origin API call Go-Svelte
+- Simple page in Svelte side for job posting dashboard
+
+
 ## Core Sprint (Job dashboard) later on
 - Filter by date range backend
 - Filter by other options backend
