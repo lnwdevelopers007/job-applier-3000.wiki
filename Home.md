@@ -1,1 +1,4 @@
-Welcome to the job-applier-3000 wiki!
+# Welcome to the job-applier-3000 wiki!
+## Documentations
+* [Proposal](https://docs.google.com/document/d/16OF_6yF7N0Zt3XSZ06osVxklX_Yue2I6FYgFpQH8DgM/)
+* Mock-up: [initial](https://www.figma.com/design/nP5CZQyykCb6n4yqZJqpFZ/JA-3000?node-id=0-1&p=f&t=rcoDV1GIKVBr2FTb-0), [revised](https://www.figma.com/design/ZM2sJ9qURxfv5outjjkZjL/Job-Applier-3000?node-id=0-1&p=f&t=gD9PStHLTDcbefBy-0)
