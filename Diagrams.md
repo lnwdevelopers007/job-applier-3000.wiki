@@ -3,7 +3,7 @@
 
 
 ## Database
-
+Boxes in yellow = implement as a collection.
 <img width="1000" height="900" alt="db3" src="https://github.com/user-attachments/assets/a00b2e41-27a7-47c4-a5f8-538697955f0b" />
 
 
