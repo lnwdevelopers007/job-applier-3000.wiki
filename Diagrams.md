@@ -3,8 +3,8 @@
 
 
 ## Database
-<img width="930" height="1130" alt="db" src="https://github.com/user-attachments/assets/15a90d24-397b-48b3-8f0e-144317a76323" />
 
+<img width="1010" height="880" alt="db2" src="https://github.com/user-attachments/assets/9496c991-f91b-472a-8498-5b7f4cbbf8b9" />
 
 
 ## Class Diagram
