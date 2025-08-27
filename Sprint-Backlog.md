@@ -29,6 +29,10 @@
   - Advanced job posting API with filter options
 - Github action for checking code formats
 
+## Third Elaborative Sprint
+- Use case diagram
+- SRS
+
 ## Core Sprint (Job dashboard) later on
 - Filter by date range backend
 - Filter by other options backend
