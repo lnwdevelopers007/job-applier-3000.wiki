@@ -1,5 +1,5 @@
 ## Functional Requirements
-1. To be a user, have to authenticate via Google OAuth.
+1. To be a user, have to be able to login and register.
 2. Each job posting can have its own different structure of detail.
 3. University users can filter job posting.
 4. Jobseeker users can apply and cancel applying in any job posting.
