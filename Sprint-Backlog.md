@@ -32,6 +32,8 @@
 ## Third Elaborative Sprint
 - Use case diagram
 - SRS
+- 2 more pages in frontend
+- OAuth backend
 
 ## Core Sprint (Job dashboard) later on
 - Filter by date range backend
