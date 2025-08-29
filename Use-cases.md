@@ -12,7 +12,8 @@
 6. Guest: wait for admin to verify (use case A1).
 7. System: send email to user telling them whether they are verified or not.
 
-**Alternative case**: Guest use the same e-mail as one of the verified email to register;
+**Alternative case**: Guest use the same e-mail as one of the verified email to register.
+
 Show pop-up with link to login page.
 
 ### R2: Company registers
@@ -39,7 +40,8 @@ Show pop-up with link to login page.
 6. Guest: wait for admin to verify (use case A1).
 7. System: send email to user telling them whether they are verified or not.
 
-**Alternative case**: Guest use the same e-mail as one of the verified email to register;
+**Alternative case**: Guest use the same e-mail as one of the verified email to register.
+
 Show pop-up with link to login page.
 
 ### L1: User login
@@ -49,9 +51,11 @@ Show pop-up with link to login page.
 1. Student/Faculty: use OAuth to login.
 1. System: redirect user to the job listing/dashboard page depending on the user's role.
 
-**Alternative case 1**: user got banned; show pop up.
+**Alternative case 1**: user got banned
 
-**Alternative case 2**: User login before admin verify their account
+show pop up.
+
+**Alternative case 2**: User login before admin verify their account.
 
 4a. Show pop-up that the user is still in verification process.
 
@@ -78,7 +82,8 @@ Show pop-up with link to login page.
 4. Recruiter: press "save".
 5. System: list/delist the job based on job posting timeline.
 
-Alternative case: job seeker apply based on the old timeline.
+**Alternative case**: Job seeker apply based on the old timeline.
+
 Accepts the job seeker and flags them in Company dashboard as "Applied before the timeline was edited" or equivalent.
 
 ### C4: Company delete/delist job
@@ -147,22 +152,45 @@ TBA
 
 ### S1: Job Seeker edit profile
 
+1. Job Seeker: go to dashboard.
+1. Job Seeker: click "Settings" tab.
+1. Job Seeker: click "edit profile".
+1. Job Seeker: edits their profile (including their documents).
+1. Job Seeker: click "save".
 
-### S2: Job Seeker upload documents
-Alternative case: file size too big
-Alternative case: wrong file format
-### S3: Job Seeker edit documents
-Alternative case: file size too big
-Alternative case: wrong file format
+### S2: Job Seeker edit documents
 
-### S4: Job Seeker delete documents
+1. Job Seeker: go to dashboard.
+1. Job Seeker: click "Settings" tab.
+1. Job Seeker: click "edit profile".
+1. Job Seeker: scrolls down to "documents" tab.
+1. Job Seeker: add or remove documents.
+1. Job Seeker: click "save".
 
-### S5: Job Seeker view jobs
+**Alternative case**: File size too big.
 
-1. Faculty: login (use case L1).
-1. Faculty: can see jobs.
+Display a pop-up warning the user that the file size is too big.
 
-### S6: Job Seeker apply jobs
+**Alternative case**: wrong file format.
+
+Display a pop-up warning the user that the file format is wrong.
+
+### S3: Job Seeker view jobs
+
+1. Job Seeker: login (use case L1).
+1. Job Seeker: can see jobs.
+
+### S4: Job Seeker apply jobs
+
+1. Job Seeker: login (use case L1).
+1. Job Seeker: select the job they wished to apply.
+1. Job Seeker: click "apply".
+1. System: sends electronic mail to the recruiter and save the application to the database.
+
+### S5: Job Seeker see their application status
+
+1. Job Seeker: navigate to "My Appication" tab.
+1. Job Seeker: can see all the jobs they applied and their status.
 
 ## Administrator
 
