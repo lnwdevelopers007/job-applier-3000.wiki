@@ -34,6 +34,7 @@
 - SRS
 - pages in frontend without functionality
 - OAuth backend
+- API for job posts (edit/delete)
 
 ## Fourth Sprint
 - API endpoints
