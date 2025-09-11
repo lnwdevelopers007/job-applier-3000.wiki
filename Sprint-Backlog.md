@@ -38,6 +38,7 @@
 
 ## Fourth Sprint
 - API endpoints
+- OAuth redirect back to frontend
 - Fixing schema to match frontend
 - Create job and edit job functionality
 - Search job and filter job functionality
