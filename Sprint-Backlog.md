@@ -37,5 +37,6 @@
 
 ## Fourth Sprint
 - API endpoints
+- (Middleware backend)
 - Create job and edit job functionality
 - Search job and filter job functionality
