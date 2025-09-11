@@ -38,6 +38,6 @@
 
 ## Fourth Sprint
 - API endpoints
-- (Middleware backend)
+- Fixing schema to match frontend
 - Create job and edit job functionality
 - Search job and filter job functionality
