@@ -35,12 +35,7 @@
 - pages in frontend without functionality
 - OAuth backend
 
-## Core Sprint (Job dashboard) later on
-- Filter by date range backend
-- Filter by other options backend
-- Filter by date range frontend
-- Filter frontend
-- Search backend
-- Search bar frontend
-- Create job posting
-- Display job posting
+## Fourth Sprint
+- API endpoints
+- Create job and edit job functionality
+- Search job and filter job functionality
