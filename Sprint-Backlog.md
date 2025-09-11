@@ -32,7 +32,7 @@
 ## Third Elaborative Sprint
 - Use case diagram
 - SRS
-- 2 more pages in frontend
+- pages in frontend without functionality
 - OAuth backend
 
 ## Core Sprint (Job dashboard) later on
