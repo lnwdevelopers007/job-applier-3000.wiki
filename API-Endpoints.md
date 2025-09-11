@@ -1,9 +1,9 @@
-#Jobs
+# Jobs
 
 |Type|Endpoint|Description|
 |-|-|-|
 |GET|/jobs|Retrieve all jobs|
-|GET|/jobs/query|Query jobs|
+|GET|/jobs/query?params|Query jobs|
 |POST|/jobs|Create a job posting|
 |PUT|/jobs/:id|Update a job posting|
 |DELETE|/jobs/:id|Delete a job posting|
@@ -14,6 +14,15 @@ Query params for /jobs/query
 3. location
 4. minSalary
 5. maxSalary
+
+# Job Application
+
+|Type|Endpoint|Description|
+|-|-|-|
+|GET|/apply/query?params|Query jobs|
+|POST|/apply|Create a job posting|
+|PUT|/apply/:id|Update a job posting|
+|DELETE|/apply/:id|Delete a job posting|
 
 # OAuth
 
