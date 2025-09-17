@@ -10,6 +10,7 @@
 ## Github branch policies
 - Naming by features for example backend-filter-by-date.
 - Having prefix frontend or backend to specific the work.
+- Need 1 approve to merge.
 
 ## Github commits
 - Using informative description to describe what have you done.
