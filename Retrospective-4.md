@@ -64,11 +64,13 @@ What Perth did well?
 - Work well
 - Diligent and fast
 
+## Meeting Goal
+
 Pan and Tai goal
 - Publish PRs faster compete each other and review PRs earlier.
 
 Perth goal
-- Tell the specific thing earlier
+- Tell the specific thing earlier since the PR from most people will come faster.
 
 Jang goal
 - Try to speak with less technical term to make others can understand even more.
