@@ -20,6 +20,7 @@ What team can be improved?
 - Check the PR and not open the PR at the end of the week. Try use draft PR.
 - Assign who will do the tasks after sprint planning right away.
 - Need more detail about the task after sprint planning.
+- No Wordle in official discord.
 
 ## New version
 
