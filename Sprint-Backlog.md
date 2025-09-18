@@ -38,8 +38,10 @@
 
 ## Fourth Sprint
 - API endpoints apply (done)
-- API endpoints company
+- API endpoints company (Tai)
+- API endpoints jobseeker (Jang)
+- Setting and homepage (Pan)
 - OAuth redirect back to frontend (done)
 - Fixing schema to match frontend (done)
 - Create job and edit job functionality (done)
-- Search job and filter job functionality
+- Search job and filter job functionality (Perth)
