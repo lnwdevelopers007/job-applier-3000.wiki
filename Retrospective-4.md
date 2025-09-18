@@ -58,7 +58,7 @@ What Jang did well?
 What Perth can be improved?
 - Work too fast you should go grade junior hw.
 - Layout frontend does not looking good.
-- Not speak much.
+- Not speak much when it is come to specific thing.
 
 What Perth did well?
 - Work well
