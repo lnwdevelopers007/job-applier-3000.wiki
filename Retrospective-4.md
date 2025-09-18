@@ -52,11 +52,11 @@ What Jang did well?
 - Have research before
 - Can solve problems
 
-What Perth did well?
-- Work well
-- Diligent and fast
-
 What Perth can be improved?
 - Work too fast you should go grade junior hw.
 - Layout frontend does not looking good.
 - Not speak much.
+
+What Perth did well?
+- Work well
+- Diligent and fast
