@@ -1,3 +1,5 @@
+## Original Version
+
 What went right?
 - Use AI very good.
 - Try to work with in the week.
@@ -22,7 +24,7 @@ What team can be improved?
 - Need more detail about the task after sprint planning.
 - No Wordle in official discord channel please.
 
-## Upgraded version
+## Upgraded Version
 
 What Pan can be improved?
 - Check the PR approval channel even more or open the notification because you rarely come in and check it unless there is a mention in there.
