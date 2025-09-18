@@ -37,8 +37,9 @@
 - API for job posts (edit/delete)
 
 ## Fourth Sprint
-- API endpoints
-- OAuth redirect back to frontend
-- Fixing schema to match frontend
-- Create job and edit job functionality
+- API endpoints apply (done)
+- API endpoints company
+- OAuth redirect back to frontend (done)
+- Fixing schema to match frontend (done)
+- Create job and edit job functionality (done)
 - Search job and filter job functionality
