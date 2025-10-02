@@ -47,4 +47,6 @@
 - Search job and filter job functionality (Perth)
 
 ## Fifth Sprint
+- 3 latest jobs in HomePage (Perth)
+- Edit profile pages
 -
