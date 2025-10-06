@@ -32,3 +32,12 @@ Query params for /jobs/query
 |GET|/auth/:provider/callback|Callback function for OAuth (will redirect to the frontend|
 |GET|/auth/:provider/logout|Log out|
 |GET|/auth/user|Fetch user information from cookie (for front-end use after oauth callback)|
+
+
+# Files
+|Type|Endpoint|Description|
+|-|-|-|
+|POST|/files/upload|Upload file|
+|GET|/files/download/:id|Download file|
+|GET|/files/user/:userId|List user's files|
+|DELETE |/files/:id| Delete file|
