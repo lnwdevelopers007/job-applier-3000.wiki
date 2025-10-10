@@ -50,3 +50,7 @@
 - 3 latest jobs in HomePage (Perth)
 - Edit profile pages
 - Role separation
+- Middleware of file management (Tai)
+- Frontend restriction role access (Pan)
+- Email (Jang)
+- Company manage the applicants (Perth)
