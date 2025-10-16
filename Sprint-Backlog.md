@@ -56,3 +56,11 @@
 - Frontend restriction role access (Pan)
 - Email (Jang)
 - Company manage the applicants (Perth)
+
+## Seventh Sprint
+- Apply detail and Job detail page + view button for jobseeker (Pan)
+- Delete job via frontend + Email (Perth)
+- File handling company + jobseeker via frontend (Tai)
+- Bug from application job seeker (Jang)
+- Bug for login and overwrite username (Jang)
+- Email from company accept/reject (Perth)
