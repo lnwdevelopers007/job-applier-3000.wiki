@@ -66,13 +66,13 @@
 - Email from company accept/reject (Perth)
 
 ## Eighth Sprint
-- API endpoint in code
-- Update API endpoint
-- Update ER diagram
-- User manual
+- API endpoint in code OPENAPI & APIDOC (Perth)
+- Update API endpoint (Tai)
+- Update ER diagram (Jang)
+- User manual (Jang)
 - Jang's Secret XDD
-- Enhancement and bug fixes
-- Company Analytic page
-- Validate form in frontend create job posting
-- Faculty
-- Remaining work
+- Enhancement and bug fixes (Jang)
+- Company Analytic page (Perth)
+- Validate form in frontend create job posting (Pan)
+- Faculty (Pan)
+- Remaining work from last iteration (Tai)
