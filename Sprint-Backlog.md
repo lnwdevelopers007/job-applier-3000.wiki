@@ -64,3 +64,12 @@
 - Bug from application job seeker (Jang)
 - Bug for login and overwrite username (Jang)
 - Email from company accept/reject (Perth)
+
+## Eighth Sprint
+- Update API endpoint
+- Update ER diagram
+- User manual
+- Jang's Secret XDD
+- Enhancement and bug fixes
+- Faculty
+- Remaining work
