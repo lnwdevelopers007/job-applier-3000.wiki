@@ -66,11 +66,13 @@
 - Email from company accept/reject (Perth)
 
 ## Eighth Sprint
+- API endpoint in code
 - Update API endpoint
 - Update ER diagram
 - User manual
 - Jang's Secret XDD
 - Enhancement and bug fixes
 - Company Analytic page
+- Validate form in frontend create job posting
 - Faculty
 - Remaining work
