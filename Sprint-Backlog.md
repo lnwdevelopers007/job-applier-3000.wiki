@@ -71,5 +71,6 @@
 - User manual
 - Jang's Secret XDD
 - Enhancement and bug fixes
+- Company Analytic page
 - Faculty
 - Remaining work
