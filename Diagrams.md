@@ -10,4 +10,4 @@ Boxes in yellow = implement as a collection.
 ## Class Diagram
 
 Since Go doesn't support all features of Object-Oriented Programming, some classes will going to be conceptual.
-<img width="900" height="540" alt="kurasu" src="https://github.com/user-attachments/assets/45a493ff-97a7-4a99-bf25-afcbbebc9d25" />
+<img width="920" height="540" alt="kurasu-it8" src="https://github.com/user-attachments/assets/595e81fa-ab0c-4ae8-bb62-01050a93f436" />
