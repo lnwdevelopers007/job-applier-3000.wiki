@@ -78,7 +78,9 @@
 - Remaining work from last iteration (Tai)
 
 ## Ninth Sprint
-- Bug fix?
+- Bug fixes
 - E2E testing
 - Admin
 - Docker
+- Faculty Continue
+- OWASP (maybe)
