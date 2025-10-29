@@ -76,3 +76,9 @@
 - Validate form in frontend create job posting (Pan)
 - Faculty (Pan)
 - Remaining work from last iteration (Tai)
+
+## Ninth Sprint
+- Bug fix?
+- E2E testing
+- Admin
+- Docker
