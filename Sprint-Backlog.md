@@ -78,10 +78,14 @@
 - Remaining work from last iteration (Tai)
 
 ## Ninth Sprint
-- Bug fixes
-- E2E testing
+- E2E testing (Perth)
 - Admin
-- Docker
-- Faculty Continue
-- Upload Files Continue
-- OWASP (maybe)
+  - Frontend
+    - Dashboard for managing users (Jang)
+    - Dashboard for managing job posts (Pan)
+  - Backend
+    - Add field Ban (Boolean) (Tai)
+- Docker (Perth)
+- Faculty Continue (Pan)
+- Upload Files Continue (Tai)
+- SAD Software Architecture Document (Tai)
