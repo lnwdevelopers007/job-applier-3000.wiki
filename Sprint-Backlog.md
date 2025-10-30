@@ -85,6 +85,7 @@
     - Dashboard for managing job posts (Pan)
   - Backend
     - Add field Ban (Boolean) (Tai)
+    - Add API endpoint for admin and verifying users + email(Perth)
 - Docker (Perth)
 - Faculty Continue (Pan)
 - Upload Files Continue (Tai)
