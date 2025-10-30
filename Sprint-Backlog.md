@@ -90,3 +90,4 @@
 - Faculty Continue (Pan)
 - Upload Files Continue (Tai)
 - SAD Software Architecture Document (Tai)
+- Test Plan (Jang)
