@@ -87,13 +87,17 @@
     - Add field Ban (Boolean) (Tai)
     - Add API endpoint for admin and verifying users + email(Perth)
 - Docker (Perth)
-- Faculty Continue (Pan)
 - Upload Files Continue (Tai)
 - SAD Software Architecture Document (Tai)
 - Test Plan (Jang)
 
 ## Tenth Sprint
-- Remaining Unit tests
-- Middleware for managing access of API
--
--
+- Remaining Unit tests [No need rushing] (Jang, Tai)
+- Middleware for managing access of API (Tai)
+- UAT (Perth)
+- Company note controller (Jang)
+- Company note frontend (Pan)
+- Registration form input files (Perth)
+- Faculty Continue (Pan)
+- API ban and ban field (Tai)
+- Document add access table and more (Tai)
