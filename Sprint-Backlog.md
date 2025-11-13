@@ -101,3 +101,14 @@
 - Faculty Continue (Pan)
 - API ban and ban field (Tai)
 - Document add access table and more (Tai)
+
+## Eleventh Sprint
+- Software sec doc (Everyone)
+- PDPA page + field for accepting the law (Jang)
+- Show unverify modal for unverified user when they logged in (Pan)
+- Show ban modal for banned user when they logged in (Tai)
+- Security testing DAST? (Perth)
+- Logging (Jang)
+- Fix signup for existing user (when user signed-up but already have account, tell somehow to sign in or redirect to log in) (Perth)
+- ASVS & Threat modelling (Perth, Jang) around 20-25 items
+- Presentation (Jang) then everyone comes review
