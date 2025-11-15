@@ -5,3 +5,4 @@
 * [Software Specification & Requirements](https://docs.google.com/document/d/1bptpx11Q58FpR0TVr0vmmYj3VpViono0aeF0kumSxqE/edit?tab=t.0#heading=h.2m79lf8kaxhf)
 * [Software Architecture Document](https://docs.google.com/document/d/1NWsjFbAtmdqoOUUU4iIMS-YKjOyla1z22hYRQAAA6FA/edit?usp=sharing)
 * [Software testing report](https://docs.google.com/document/d/1fyjUw80CtvzTT2nAZ8OKQz4xIV_FaAr3lPT1PvTINyM/edit?tab=t.0)
+* [Threat modelling design](https://www.canva.com/design/DAG4v6DdSuE/4I1qpY8tZapic-I1Dtttkg/edit?utm_content=DAG4v6DdSuE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
